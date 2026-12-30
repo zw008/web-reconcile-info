@@ -1,7 +1,11 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-4xhjeZI6Yack3KY+tdcCBVG2j7+wwSm5TptbKHQXSFE='; base-uri 'none'; form-action 'none'"><title>Web Reconcile · 隐私政策 / Privacy</title><script>const requested=new URLSearchParams(location.search).get('lang')
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-DtTydW1XmSPH5tc5wVIb6sKnapxte/GElSk5mqwCKhg='; base-uri 'none'; form-action 'none'"><title>Web Reconcile · 隐私政策 / Privacy</title><script>const requested=new URLSearchParams(location.search).get('lang')
 const zh=requested==='zh'||(requested!=='en'&&navigator.language.toLowerCase().startsWith('zh'))
-document.documentElement.lang=zh?'zh-CN':'en'</script>
-<style>html[lang=en] .zh,html[lang=zh-CN] .en{display:none}
+document.documentElement.lang=zh?'zh-CN':'en'
+if(new URLSearchParams(location.search).get('channel')==='mac'){
+  document.documentElement.classList.add('mac')
+  addEventListener('DOMContentLoaded',()=>{for(const a of document.querySelectorAll('a[href]')){const u=new URL(a.href);if(u.protocol.startsWith('http')&&u.origin===location.origin){u.searchParams.set('channel','mac');a.href=u.href}}})
+}</script>
+<style>.mac .direct,html[lang=en] .zh,html[lang=zh-CN] .en{display:none}
 body{max-width:790px;margin:auto;padding:0 6vw;font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Segoe UI",sans-serif;color:#1d1d1f;background:#fafafc}header,nav,footer{display:flex;flex-wrap:wrap;align-items:center;gap:16px}header,footer{justify-content:space-between;border-bottom:1px solid #d9dbe0;padding:21px 0}header a{text-decoration:none;color:#545861}header>a{color:#1d1d1f;font-size:20px;letter-spacing:-.55px;font-weight:700}a{color:#0064cf;text-underline-offset:4px;overflow-wrap:anywhere}a[aria-current]{color:#0064cf;font-weight:600;text-decoration:underline}h1{margin:1.25em 0 .45em;line-height:1.28;font-size:clamp(27px,4vw,38px);letter-spacing:-.02em}h2{margin:1.55em 0 .45em;font-size:21px}ul,ol{padding-left:1.4em}li{margin:.55em 0}p{margin:.5em 0 1em}.lead{color:#50545b;font-size:18px}.cta{display:inline-block;background:#0064cf;color:white;padding:.5em 1em;border-radius:9px;text-decoration:none}footer{margin:3em 0;border-top:1px solid #d9dbe0;border-bottom:none;color:#545861;font-size:14px}.practice{scroll-margin-top:20px}
 .practiceTables{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 table{table-layout:fixed;width:100%;font-size:14px;line-height:1.4;border-collapse:collapse;font-variant-numeric:tabular-nums;background:#fff}
@@ -23,7 +27,9 @@ details{margin-top:16px}
 <h2>保存和删除</h2>
 <ul><li>待载入的网页快照保存在 Chrome 会话存储中，载入、丢弃或结束浏览器会话后清除。工作台当前数据在内存中，重新开始或关闭该页可清除。</li><li>主动保存的规则含任务名、列名和参数。基线还包含时间和可能带业务编号的问题标识。它们明文保存在本地，可在「我的规则」逐条删除。扩展不通过账号同步这些数据。</li><li>合并表会保留主键与勾选列，包括未配对行。下载的报告可能含业务数据、文件名、回执或备注。规则文件含任务名和字段名。下载文件由你保管和删除，卸载扩展不会删除下载文件。</li></ul>
 <p>手动选择的语言保存在本机，切回自动即可重置。可安装的网页应用仅缓存静态资源，部署站点会收到加载或更新所需的普通网络请求。清除站点数据会删除本站点的缓存和本地设置。各版本不自动同步工作数据。</p>
-<h2>可选付费服务</h2>
+<h2>Mac App Store 购买</h2>
+<p>Mac 商店版在本机沙盒中处理表格。Apple 的 StoreKit 服务提供本地化商品信息、付款、交易状态和恢复购买。应用在设备上验证购买权益，不取得银行卡信息，不向 Apple 或开发者传输核对内容，不需要注册邮箱。Apple 按其<a href="https://www.apple.com/legal/privacy/">隐私政策</a>处理交易。主动发送支持邮件时开发者会收到发件地址和你提供的内容，用于回复问题。</p>
+<h2>扩展和独立分发版的可选邮箱激活</h2>
 <p>免费功能无需注册。申请 Pro 或补发时，由你在自己的邮件客户端确认发送。开发者收到发件邮箱和你提供的订单参考号，仅用于核实购买、签发、补发和支持。请勿附加表格、支付凭证截图或敏感信息。扩展不代发邮件、不处理付款，也不会自动提交邮箱。邮件由你和开发者各自的邮箱服务商处理。购买渠道另有其适用的隐私说明。</p>
 <p>邮箱与激活码在设备上核验，扩展本地只保存邮箱摘要和签名激活码，不保存明文邮箱。可从版本窗口移除授权。邮件注册记录仅保留至履行授权、售后和适用法定留存义务所需的期限。可通过下方邮箱请求查询、更正或删除。若删除核单记录，可能无法补发。</p>
 <h2>共享与有限使用</h2>
@@ -38,7 +44,9 @@ details{margin-top:16px}
   <h2>Storage and deletion</h2>
   <p>Pending web captures are kept in Chrome session storage until loaded, discarded or the session ends. Current inputs are in memory. Start over or close the workbench to clear them. Rules, task names and column names you save, and optional baselines with timestamps and issue identifiers, are stored locally without encryption. Identifiers may contain business IDs. Delete tasks under My rules. Manual language preferences stay on the device. Select Auto to reset them.</p>
   <p>Joined tables include keys and selected columns, including unpaired rows. Downloaded reports may contain source names, business data, receipts and notes. Rule files contain task and column names. You control sharing and deletion. Uninstalling does not remove downloaded files. The installable web app caches application assets for offline use. Clearing site data removes cached files and local settings for that origin. The web host receives normal requests for the application files.</p>
-  <h2>Optional Pro activation</h2>
+  <h2>Mac App Store purchases</h2>
+  <p>The Mac App Store edition processes tables locally in a sandbox. Apple supplies localized products, payments, transaction status and restoration through StoreKit. The app verifies access on your Mac. It receives no card details, sends no reconciliation data to Apple or the developer and requires no email registration. Apple processes transactions under its <a href="https://www.apple.com/legal/privacy/">privacy policy</a>. If you email support, the developer receives your email address and the information you choose to send to respond to your request.</p>
+  <h2>Optional email activation for the extension and direct editions</h2>
   <p>Free does not require an account. You choose whether to send a request from your email client. The developer receives the sender address and any order reference you provide solely for verification, issuing or replacing a code, and support. Do not attach business data or payment details. We do not send email or process payments on your behalf. Email providers and the purchase channel have their own policies.</p>
   <p>Your email address and activation code are verified locally. The app retains only an email digest and signed code. Use Remove license to clear them. Registration correspondence is retained only as long as needed for licensing, support and applicable recordkeeping. Email us to request access, correction or deletion. Deletion may prevent reissue.</p>
   <h2>Sharing and Limited Use</h2>

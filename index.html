@@ -1,7 +1,11 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-4xhjeZI6Yack3KY+tdcCBVG2j7+wwSm5TptbKHQXSFE='; base-uri 'none'; form-action 'none'"><title>Web Reconcile · 产品说明 / Overview</title><script>const requested=new URLSearchParams(location.search).get('lang')
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-DtTydW1XmSPH5tc5wVIb6sKnapxte/GElSk5mqwCKhg='; base-uri 'none'; form-action 'none'"><title>Web Reconcile · 产品说明 / Overview</title><script>const requested=new URLSearchParams(location.search).get('lang')
 const zh=requested==='zh'||(requested!=='en'&&navigator.language.toLowerCase().startsWith('zh'))
-document.documentElement.lang=zh?'zh-CN':'en'</script>
-<style>html[lang=en] .zh,html[lang=zh-CN] .en{display:none}
+document.documentElement.lang=zh?'zh-CN':'en'
+if(new URLSearchParams(location.search).get('channel')==='mac'){
+  document.documentElement.classList.add('mac')
+  addEventListener('DOMContentLoaded',()=>{for(const a of document.querySelectorAll('a[href]')){const u=new URL(a.href);if(u.protocol.startsWith('http')&&u.origin===location.origin){u.searchParams.set('channel','mac');a.href=u.href}}})
+}</script>
+<style>.mac .direct,html[lang=en] .zh,html[lang=zh-CN] .en{display:none}
 body{max-width:790px;margin:auto;padding:0 6vw;font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Segoe UI",sans-serif;color:#1d1d1f;background:#fafafc}header,nav,footer{display:flex;flex-wrap:wrap;align-items:center;gap:16px}header,footer{justify-content:space-between;border-bottom:1px solid #d9dbe0;padding:21px 0}header a{text-decoration:none;color:#545861}header>a{color:#1d1d1f;font-size:20px;letter-spacing:-.55px;font-weight:700}a{color:#0064cf;text-underline-offset:4px;overflow-wrap:anywhere}a[aria-current]{color:#0064cf;font-weight:600;text-decoration:underline}h1{margin:1.25em 0 .45em;line-height:1.28;font-size:clamp(27px,4vw,38px);letter-spacing:-.02em}h2{margin:1.55em 0 .45em;font-size:21px}ul,ol{padding-left:1.4em}li{margin:.55em 0}p{margin:.5em 0 1em}.lead{color:#50545b;font-size:18px}.cta{display:inline-block;background:#0064cf;color:white;padding:.5em 1em;border-radius:9px;text-decoration:none}footer{margin:3em 0;border-top:1px solid #d9dbe0;border-bottom:none;color:#545861;font-size:14px}.practice{scroll-margin-top:20px}
 .practiceTables{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 table{table-layout:fixed;width:100%;font-size:14px;line-height:1.4;border-collapse:collapse;font-variant-numeric:tabular-nums;background:#fff}
@@ -27,7 +31,7 @@ details{margin-top:16px}
 <p>在目标网页勾选字段，用一条源记录检查漏填、错填和版本。扩展不会修改或提交表单。提交后可自行登记回执编号。</p>
 <h2>免费版和 Pro</h2>
 <p>免费版免注册，核对次数不限，包含质量检查、表单核对、两种报告和一个可反复使用的任务及基线。Pro 为可选付费功能，增加多任务、规则文件导入导出和按筛选批量标记已阅。</p>
-<p><a class="cta" href="help.html?lang=zh">使用指南与邮箱激活 →</a></p></main></div><div class="en" lang="en"><header><a href="index.html?lang=en">Web Reconcile</a><nav><a href="index.html?lang=en" aria-current="page">Overview</a><a href="help.html?lang=en">Help</a><a href="privacy.html?lang=en">Privacy</a><a href="?lang=zh" lang="zh">中文</a></nav></header><main><h1>Did the right data make it across?</h1>
+<p><a class="cta" href="help.html?lang=zh">查看使用指南 →</a></p></main></div><div class="en" lang="en"><header><a href="index.html?lang=en">Web Reconcile</a><nav><a href="index.html?lang=en" aria-current="page">Overview</a><a href="help.html?lang=en">Help</a><a href="privacy.html?lang=en">Privacy</a><a href="?lang=zh" lang="zh">中文</a></nav></header><main><h1>Did the right data make it across?</h1>
   <p class="lead">Compare two web tables, spreadsheets or a selected form with its source. Web Reconcile shows what is missing, which values changed and which issues still need attention. Work locally without a sign-up.</p>
   <h2>Six orders. Six delivery rows. Five discrepancies.</h2>
   <p>In the built-in example, one amount is 100 higher, another is 30 lower. The net difference is only 70. The total absolute difference is 130. A missing order and an extra delivery appear separately.</p>
