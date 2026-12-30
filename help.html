@@ -6,7 +6,9 @@ body{max-width:790px;margin:auto;padding:0 6vw;font:16px/1.75 -apple-system,Blin
 <body><div class="zh" lang="zh-CN"><header><a href="index.html?lang=zh">Web Reconcile</a><nav><a href="index.html?lang=zh">产品说明</a><a href="help.html?lang=zh" aria-current="page">使用帮助</a><a href="privacy.html?lang=zh">隐私政策</a><a href="?lang=en" lang="en">English</a></nav></header><main><h1>从第一次核对到下次复查</h1>
 <h2>1　打开工作台</h2>
 <p>安装 Chrome 扩展后点击工具栏里的 Web Reconcile，选择「打开核对工作台」。可以一次选择两个文件，核实 A、B 方向。第一次也可以用「订单与交付」示例，点击「开始核对」，再点击「模拟第二轮」查看复查进展。</p>
+<p>插件默认跟随 Chrome 的界面语言。中文环境显示简体中文，其他环境显示英文。可以在扩展弹窗或工作台手动切换，选择「自动」即可恢复跟随。</p>
 <h2>2　选择来源和口径</h2>
+<p><b>一份文件和一个网页</b>　例如 A 导入本地订单文件。在已登录的发货页面点击扩展图标，再打开工作台。在 B 点「选择网页」，从已授权页面中选择目标，点「扫描表格」，选定表格并点「导入到 B」。如果列表中没有该页，请在原页再次点击扩展，再回来刷新列表。也可以反过来使用。</p>
 <p>可拖入带唯一表头的 UTF-8 CSV、TSV、XLSX，或粘贴表格。单文件最大 12 MB，单表最多 1 万行、200 列、30 万格。Excel 按存储值读取，日期和前导零请先预览。公式请先转为值，合并单元格请先拆平。</p>
 <p>读取网页时，在当前页点扩展，扫描并选择可见表格，设为 A 或 B，再载入工作台。网页只读取顶层页面已经加载的内容。双表核对时需独立核实原系统总行数。多页列表、虚拟滚动、跨框架或受限页面请改用完整导出文件。</p>
 <p>确认两侧主键、字段和单位。金额每次只比较一个币种，不换汇。容差为绝对值。未映射字段不参与逐值核对。出现「无法判定」时，先排查重复键、空值、覆盖范围和控制合计。</p>
@@ -19,6 +21,8 @@ body{max-width:790px;margin:auto;padding:0 6vw;font:16px/1.75 -apple-system,Blin
 <p>如遇问题，请发邮件说明 Chrome 版本和复现步骤。请使用示例数据，避免发送真实业务记录。</p></main></div><div class="en" lang="en"><header><a href="index.html?lang=en">Web Reconcile</a><nav><a href="index.html?lang=en">Overview</a><a href="help.html?lang=en" aria-current="page">Help</a><a href="privacy.html?lang=en">Privacy</a><a href="?lang=zh" lang="zh">中文</a></nav></header><main><h1>Your first check and recheck</h1>
   <h2>1　Choose your sources</h2>
   <p>In Chrome, click Web Reconcile and choose Open workbench. Select two files together or paste each table. A is the reference. Check the direction and swap if needed. To explore safely, choose See a sample result.</p>
+  <p>By default the extension follows the Chrome interface language. It uses Simplified Chinese for Chinese locales and English otherwise. Choose another language in the popup or workbench, or select Auto to follow Chrome again.</p>
+  <p><b>One file and one web page.</b> Import an order file into A. Click Web Reconcile in the toolbar on the delivery page and open the workbench. On side B select Choose page. Pick the authorized page, click Scan tables, choose the table and select Import into B. If the page is missing, click the extension on the source tab again and refresh the list. Either side can hold the file.</p>
   <p>Use UTF-8 CSV, TSV or XLSX with a unique header row. Each file can be up to 12 MB. Each table can have up to 10,000 rows, 200 columns and 300,000 cells. Preview dates and leading zeros. XLSX uses stored values. Replace formulas with values and unmerge cells before importing.</p>
   <p>For web data, use the Chrome extension on each page. Scan and choose a visible table, assign it to A or B and load the capture. Verify total rows independently. Only loaded top-level content can be read. Export complete files for virtual lists, frames and paginated grids.</p>
   <h2>2　Confirm the mapping</h2>

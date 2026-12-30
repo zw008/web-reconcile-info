@@ -7,7 +7,7 @@ body{max-width:790px;margin:auto;padding:0 6vw;font:16px/1.75 -apple-system,Blin
 <p class="lead">网页、表格文件和表单之间，哪一条漏了，哪一个值变了，上次的问题修好了吗？Web Reconcile 在 Chrome 里完成核对。</p>
 <h2>两张表各有六行，为什么有五组异常？</h2>
 <p>内置订单示例里，一笔多了 100，另一笔少了 30。净差只有 70，需核查的绝对差额却是 130。还要另外查缺失和多出的记录。</p><p>在工作台点「查看差异示例」，展开 SO-1042 看原始金额，再点「模拟第二轮」确认哪些问题已解决。无需注册或提供真实文件。</p><h2>换成自己的数据</h2>
-<p>把订单放在 A，把发货记录放在 B。确认建议的订单号和行号，按数量、金额核对。行顺序不同也能配对。缺少主键、重复行或网页总数不符时，先提示需要核实的原因。</p>
+<p>例如把订单文件放在 A，在 B 点「选择网页」核对发货系统里的表格。两侧都能用文件、网页表格或粘贴的数据。确认建议的订单号和行号，按数量、金额核对。行顺序不同也能配对。缺少主键、重复行或网页总数不符时，先提示需要核实的原因。</p>
 <ul><li><b>看影响</b>　分别列出缺失、多余、差额绝对值合计和净差。差额不等同于实际损失。</li><li><b>找原因</b>　展开原行，记录处理说明，导出 HTML 或 Excel 报告。</li><li><b>再复查</b>　保存基线，用相同范围和规则检查新数据，区分已解决、仍存在、新增与待核实。</li></ul>
 <h2>提交表单前再看一眼</h2>
 <p>在目标网页勾选字段，用一条源记录检查漏填、错填和版本。扩展不会修改或提交表单。提交后可自行登记回执编号。</p>
@@ -19,6 +19,7 @@ body{max-width:790px;margin:auto;padding:0 6vw;font:16px/1.75 -apple-system,Blin
   <p>In the built-in example, one amount is 100 higher, another is 30 lower. The net difference is only 70. The total absolute difference is 130. A missing order and an extra delivery appear separately.</p>
   <p>Open the workbench and choose <strong>See a sample result</strong>. Expand SO-1042 to see the original values. Select <strong>Try a second run</strong> to see which issues were fixed.</p>
   <h2>Start with your own data</h2>
+  <p>Try an order file on side A. On side B, select Choose page to compare it with a delivery table from a site you have authorized.</p>
   <ul><li><b>Orders and stock</b> · Match on order and line number, or SKU and warehouse. Review differences in quantity and amount.</li>
   <li><b>Migration checks</b> · Compare inventory exports by asset ID. Spot configuration changes and duplicate keys.</li>
   <li><b>Before submitting a form</b> · Compare selected fields with a source row in the extension. Correct errors yourself, then record a receipt if needed.</li></ul>
